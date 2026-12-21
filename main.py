@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""A one-line excuse for hitting snooze, printed and saved.
+"""A sleepy negotiation with the alarm clock, printed and saved as entry.txt.
 
-The entry: five more minutes, defended by a dream job that is
-too good to be fired from before coffee.
+The excuse: in the dream, the sleeper is employed, punctual, and just got
+Friday off, so waking up now amounts to being fired before coffee.
 """
+
 import os
 from pathlib import Path
-
 LINE = (
     "Five more minutes — in this dream I'm employed, punctual, and my boss just said "
     "'take Friday off'; wake me now and you're firing me before coffee."
@@ -16,7 +16,7 @@ CAP = 200
 
 def entry_text() -> str:
     """Return the one line, checked against the bounty cap."""
-    assert len(LINE) <= CAP, "one short line, no more"
+    assert len(LINE) <= CAP, "one bleary breath, no more"
     assert "\n" not in LINE, "exactly one line"
     return LINE
 
