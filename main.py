@@ -7,6 +7,7 @@ Friday off, so waking up now amounts to being fired before coffee.
 
 import os
 from pathlib import Path
+
 LINE = (
     "Five more minutes — in this dream I'm employed, punctual, and my boss just said "
     "'take Friday off'; wake me now and you're firing me before coffee."
